@@ -10,7 +10,7 @@
     "test": "node --test \"js/test/*.test.js\""
   },
   "devDependencies": {
-    "@embedpdf/core": "^2.15.0",
+    "@embedpdf/core": "^3.4.0",
     "@embedpdf/engines": "^2.15.0",
     "@embedpdf/models": "^2.15.0",
     "esbuild": "^0.25.0"
